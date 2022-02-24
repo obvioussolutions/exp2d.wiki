@@ -35,6 +35,19 @@ We can plot out the densities of X and Y on python using matplotlib easily:
 
 ![marginalsplot1](https://user-images.githubusercontent.com/48917933/155468938-f15f0e9b-96a6-4c70-bff7-bfc26ca8df77.PNG)
 
+One could go on and on, but here's a list of what a package like this should contain (including under construction):
+-One file that has the relevant pdf, cdf, ppf and rvs function for X,Y,XY as well as the joint pdf, cdf and rvs
+(This one is pretty much done, it just needs to be modified so that the pdf, cdf, etc functions can accept the appropriate vector parameters)
+-A wiki detailing the distribution, the derivations and proofs, as well as how to use this an examples of possible results
+-One file that contains scripts relevant to statistical inference testing as well as estimation procedures for the parameters (done)
+-One file that includes sequential tests (need to rework)
+-The general exponential generalization rv (already included)
+
+Here is a seaborn scatterplot matrix for EXPND with a =  [1,1,.97,1.05,1] and c = [.1,.1,0,.1,.2,.1,0,0,.1,.1]: 
+
+![genexp1](https://user-images.githubusercontent.com/48917933/155470906-c733eb2a-c18a-46f2-8e26-e9baf93f7e2f.PNG)
+
+
 
 
 
