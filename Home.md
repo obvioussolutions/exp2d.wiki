@@ -6,6 +6,8 @@ The exponential distribution is a continuous random variable over [0,+&infin;) w
 
 ![expnd1](https://user-images.githubusercontent.com/48917933/155465215-606f7dfc-9423-4071-bfed-9655db76d44a.PNG)
 
+(Most LaTeX code is generated using https://latexeditor.lagrida.com/)
+
 If we have a d-dimensional distribution, **a** will be d-dimensional, and **c** will be g-dimensional, where g = d*(d-1)/2. **a** corresponds to the
 rate or scale parameters that correspond to the mean, and **c** corresponds to the correlation parameters relating to each product of X[i] and X[j]. For
 d=2, g=1. The c-terms correspond to the correlation that two variables will have in this space. All a are assumed positive whereas all c's are non-negative, so they can be 0. **c** = **0** corresponds to d uncorrelated exponential distributions.
